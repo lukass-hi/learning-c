@@ -19,6 +19,16 @@ A simple command-line program that counts uppercase letters, lowercase letters, 
 - Strings
 - Character classification
 
+### 02 – Reverse Text
+
+A command-line program that prints user input in reverse order.
+
+**Skills practiced:**
+- String manipulation
+- Reverse iteration
+- Array indexing
+- Formatted output
+
 ## Technologies
 
 - C
