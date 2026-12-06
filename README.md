@@ -1,2 +1,33 @@
-# learning-c
+# Learning C
+
 My journey learning C programming through practical projects.
+
+## About
+
+I am currently learning computer science and programming through Harvard's CS50x course. This repository contains additional practice projects that help me improve my problem-solving skills.
+
+## Projects
+
+### 01 – Letter Counter
+
+A simple command-line program that counts uppercase letters, lowercase letters, digits and other ASCII characters in a text.
+
+**Skills practiced:**
+- Variables
+- Loops
+- Conditional statements
+- Strings
+- Character classification
+
+## Technologies
+
+- C
+- CS50 Library
+- VS Code
+- GitHub
+
+## Goals
+
+- Improve my problem-solving skills
+- Become more independent in programming
+- Build progressively more complex projects
