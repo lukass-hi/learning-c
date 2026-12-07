@@ -29,6 +29,17 @@ A command-line program that prints user input in reverse order.
 - Array indexing
 - Formatted output
 
+### 03 – Vowel Counter
+
+A command-line program that counts vowels and consonants in ASCII text, ignoring numbers and special characters.
+
+**Skills practiced:**
+- Logical operators
+- Character classification
+- Case conversion
+- Conditional statements
+- String iteration
+
 ## Technologies
 
 - C
