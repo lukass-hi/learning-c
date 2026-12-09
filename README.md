@@ -40,6 +40,19 @@ A command-line program that counts vowels and consonants in ASCII text, ignoring
 - Conditional statements
 - String iteration
 
+### 04 – Word Counter
+
+A command-line program that counts words in a text,
+handling multiple spaces, leading and trailing spaces,
+and empty input.
+
+**Skills practiced:**
+- Logical operators
+- String iteration
+- Array indexing
+- Character classification
+- Algorithm design
+
 ## Technologies
 
 - C
